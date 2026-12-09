@@ -11,7 +11,7 @@ SRC_DIR := src/pychopmarg
 DOCS_DIR := docs
 UV_EXEC := uv
 UVX_EXEC := uvx
-PYVERS := 3.10 3.11 3.12 3.13
+PYVERS := 3.11 3.12 3.13
 # One test environment per Python version (see `test`), so they don't replace each other.
 VENV_DIR := $(CURDIR)/.venvs
 PROJ_VER := $(shell ${UV_EXEC} version | cut -f 2 -d ' ') 
